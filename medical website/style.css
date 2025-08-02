@@ -1,0 +1,688 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  background-color: white;
+  border-bottom: 3px solid #007BFF;
+}
+
+header img {
+  height: 90px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+
+nav ul li {
+  position: relative;
+  border-left: 2px solid #007BFF;
+}
+
+nav ul li:first-child {
+  border-left: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 8px 15px;
+  display: block;
+}
+
+nav a:hover {
+  background-color: #e0f0ff;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 45px;
+  left: 0;
+  background: white;
+  border: 2px solid black;
+  padding: 10px;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  width: 220px;
+  box-shadow: 2px 2px 0px black;
+}
+
+.dropdown p {
+  margin: 5px 0;
+}
+
+.dropdown a {
+  font-weight: normal;
+  font-size: 16px;
+}
+
+nav li:hover > .dropdown,
+nav li .dropdown:hover {
+  display: block;
+}
+
+main {
+  flex: 1;
+  padding: 40px 20px;
+}
+
+.content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.intro-text {
+  width: 50%;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.people-section {
+  background-color: #007BFF;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.people-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-family: 'Comic Sans MS', cursive;
+  text-decoration: underline;
+}
+
+.people-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.person {
+  width: 250px;
+  background-color: #0066cc;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.person img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: white;
+  border-top: 3px solid #007BFF;
+  margin-top: auto;
+}
+/* --- INTERVIEW PAGE STYLES --- */
+
+.interview-title {
+  background-color: #007BFF;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-family: 'Comic Sans MS', cursive;
+  font-size: 26px;
+  border-bottom: 3px solid #005bb5;
+}
+
+.interview-image {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.interview-image img {
+  width: 300px;
+  height: auto;
+  border: 3px solid black;
+  padding: 10px;
+  background-color: white;
+}
+
+.qa-section {
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  padding: 0 20px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.qa-section h3 {
+  margin-top: 25px;
+  font-family: 'Comic Sans MS', cursive;
+}
+
+.summary-box {
+  max-width: 800px;
+  margin: 0 auto 60px auto;
+  padding: 20px;
+  border: 2px solid black;
+  background-color: white;
+  font-size: 18px;
+}
+
+.summary-box h2 {
+  font-family: 'Comic Sans MS', cursive;
+  text-align: center;
+  margin-bottom: 15px;
+  text-decoration: underline;
+}
+
+.summary-box ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 30px;
+  padding-left: 20px;
+}
+/* FAQ Page Styles */
+
+.faq-section {
+  padding: 0;
+  background-color: white;
+  font-family: 'Comic Sans MS', cursive;
+}
+
+.faq-title {
+  background-color: #007BFF;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 28px;
+  border-bottom: 3px solid #005bb5;
+}
+
+.faq-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px 20px;
+  border-bottom: 2px solid #ddd;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.faq-left {
+  flex: 1;
+  max-width: 500px;
+}
+
+.faq-left h3 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.scribbles div {
+  height: 6px;
+  background-color: black;
+  margin: 10px 0;
+  border-radius: 3px;
+  width: 100%;
+  transform: rotate(-1.5deg);
+}
+
+.faq-image img {
+  width: 220px;
+  height: auto;
+  border: 2px solid black;
+  padding: 5px;
+  background-color: white;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  background-color: white;
+  border-bottom: 3px solid #007BFF;
+}
+
+header img {
+  height: 90px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+
+nav ul li {
+  position: relative;
+  border-left: 2px solid #007BFF;
+}
+
+nav ul li:first-child {
+  border-left: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 8px 15px;
+  display: block;
+}
+
+nav a:hover {
+  background-color: #e0f0ff;
+}
+
+main {
+  flex: 1;
+  padding: 40px 20px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  font-family: 'Comic Sans MS', cursive;
+  color: #007BFF;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.team-member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.image-box {
+  width: 100px;
+  height: 100px;
+  border: 3px solid #007BFF;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.name-role {
+  font-family: 'Comic Sans MS', cursive;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.scribbles div {
+  height: 6px;
+  background-color: black;
+  margin: 5px 0;
+  width: 100%;
+  border-radius: 3px;
+  transform: rotate(-1deg);
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: white;
+  border-top: 3px solid #007BFF;
+  margin-top: auto;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  background-color: #007BFF;
+  color: white;
+  font-family: 'Comic Sans MS', cursive;
+  border-bottom: 3px solid #005bb5;
+}
+
+header img {
+  height: 90px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+
+nav ul li {
+  position: relative;
+  border-left: 2px solid #007BFF;
+}
+
+nav ul li:first-child {
+  border-left: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 8px 15px;
+  display: block;
+}
+
+nav a:hover {
+  background-color: #e0f0ff;
+}
+
+main {
+  flex: 1;
+  padding: 40px 20px;
+  background-color: white;
+}
+
+.contact-section h2 {
+  font-family: 'Comic Sans MS', cursive;
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #007BFF;
+}
+
+.contact-section p {
+  font-family: 'Patrick Hand', cursive;
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80%;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid #007BFF;
+  border-radius: 5px;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 16px;
+}
+
+textarea {
+  resize: none;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  font-family: 'Comic Sans MS', cursive;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #005bb5;
+}
+
+.socials {
+  background-color: #007BFF;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.socials h3 {
+  font-family: 'Comic Sans MS', cursive;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.social-links p {
+  font-family: 'Patrick Hand', cursive;
+  font-size: 18px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: white;
+  border-top: 3px solid #007BFF;
+  margin-top: auto;
+}
+
+/* Header Styles */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  background-color: white;
+  border-bottom: 3px solid #007BFF;
+}
+
+header img {
+  height: auto; /* Allow image to scale with width */
+  width: 150px; /* Adjust this value as needed to control width */
+  object-fit: contain; /* Ensure aspect ratio is preserved */
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+
+nav ul li {
+  position: relative;
+  border-left: 2px solid #007BFF;
+}
+
+nav ul li:first-child {
+  border-left: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 8px 15px;
+  display: block;
+}
+
+nav a:hover {
+  background-color: #e0f0ff;
+}
+
+/* --- Dropdown Menu Styles --- */
+.dropdown-wrapper {
+  position: relative;
+}
+
+.dropdown-wrapper:hover .dropdown {
+  display: block;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border: 2px solid black;
+  width: 200px;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  box-shadow: 2px 2px 0px black;
+}
+
+.dropdown p {
+  margin: 5px 0;
+}
+
+.dropdown a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  padding: 10px;
+  display: block;
+}
+
+.dropdown a:hover {
+  background-color: #f0f0f0;
+}
+/* Header Styles */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  background-color: white;
+  border-bottom: 3px solid #007BFF;
+  width: 100%; /* Ensure the header takes up the full width */
+}
+
+header img {
+  height: auto;
+  width: 150px; /* Adjust this value as needed to control the logo width */
+  object-fit: contain;
+}
+
+nav {
+  flex: 1; /* Ensures the nav bar takes up all available space */
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  justify-content: space-evenly; /* Distribute the nav items evenly across the navbar */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 8px 15px;
+  display: block;
+  text-align: center; /* Aligns the text properly within each nav item */
+}
+
+nav a:hover {
+  background-color: #e0f0ff;
+}
+
+/* --- Dropdown Menu Styles --- */
+.dropdown-wrapper {
+  position: relative;
+}
+
+.dropdown-wrapper:hover .dropdown {
+  display: block;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border: 2px solid black;
+  width: 200px;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  box-shadow: 2px 2px 0px black;
+}
+
+.dropdown p {
+  margin: 5px 0;
+}
+
+.dropdown a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  padding: 10px;
+  display: block;
+}
+
+.dropdown a:hover {
+  background-color: #f0f0f0;
+}
